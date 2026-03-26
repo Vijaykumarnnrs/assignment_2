@@ -1,0 +1,29 @@
+[
+  {
+    "order_id": "1001",
+    "customer": "Alice Smith",
+    "city": "New York",
+    "status": "Delayed",
+    "apology": "Hi Alice, I'm truly sorry for the delay in your delivery due to the unexpected heavy rain we experienced here. Your understanding and patience are greatly appreciated as we work diligently to get your order on its way to you as soon as possible. Thank you for choosing us for your purchase."
+  },
+  {
+    "order_id": "1002",
+    "customer": "Bob Jones",
+    "city": "Mumbai",
+    "status": "Pending",
+    "weather": "Smoke"
+  },
+  {
+    "order_id": "1003",
+    "customer": "Charlie Green",
+    "city": "London",
+    "status": "Pending",
+    "weather": "Clouds"
+  },
+  {
+    "order_id": "1004",
+    "customer": "InvalidCity123",
+    "city": "InvalidCity123",
+    "status": "Pending"
+  }
+]
